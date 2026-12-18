@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trophy embed example</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 980px; margin: 40px auto; padding: 0 20px; color: #1b2233; }
+  .row { display: flex; gap: 32px; flex-wrap: wrap; align-items: center; }
+  .row > div { flex: 1 1 300px; }
+  .trophy-embed { width: 100%; max-width: 420px; aspect-ratio: 2 / 3; border: 0; border-radius: 16px; display: block; }
+  .light { background: #f3f5f9; border-radius: 16px; }
+</style>
+</head>
+<body>
+  <h1>Award-winning AI for real estate</h1>
+
+  <div class="row">
+    <div>
+      <h2>Dark background (default)</h2>
+      <p>Drag the trophy to rotate it. It spins on its own when left alone.</p>
+    </div>
+    <div>
+      <iframe class="trophy-embed" src="index.html"
+        title="Australian AI Awards 2026 – AI Innovator, Real Estate – Intellistrata (3D trophy)"
+        loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <div class="row" style="margin-top:40px">
+    <div class="light">
+      <iframe class="trophy-embed" src="index.html?bg=transparent"
+        title="Australian AI Awards 2026 – AI Innovator, Real Estate – Intellistrata (3D trophy)"
+        loading="lazy" allowtransparency="true"></iframe>
+    </div>
+    <div>
+      <h2>Transparent background</h2>
+      <p>Uses <code>?bg=transparent</code> so it sits on your site's own background.</p>
+    </div>
+  </div>
+</body>
+</html>
